@@ -1,0 +1,18 @@
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# Virtual envs
+venv/
+.env/
+.env
+
+# Project data/results 
+data/
+results/
+
+# Credentials
+kaggle.json

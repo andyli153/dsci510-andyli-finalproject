@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+requests
+beautifulsoup4
+lxml
+matplotlib
+seaborn
+python-dotenv
